@@ -105,9 +105,9 @@ public class CoreValidIntradayAdapterListener {
         CoreValidIntradayFileResource vertice = null;
         CoreValidIntradayFileResource cgm = null;
         CoreValidIntradayFileResource glsk = null;
+        CoreValidIntradayFileResource ciaCrac = null;
         CoreValidIntradayFileResource mergedCnec = null;
         CoreValidIntradayFileResource marketPoint = null;
-        CoreValidIntradayFileResource ocappiMarketPoint = null;
         CoreValidIntradayFileResource pra = null;
         for (final ProcessFileDto processFileDto : processFiles) {
             if (processFileDto.getProcessFileStatus() == VALIDATED) {
@@ -119,9 +119,9 @@ public class CoreValidIntradayAdapterListener {
                     case "VERTICES" -> vertice = new CoreValidIntradayFileResource(fileName, fileUrl);
                     case "CGM" -> cgm = new CoreValidIntradayFileResource(fileName, fileUrl);
                     case "GLSK" -> glsk = new CoreValidIntradayFileResource(fileName, fileUrl);
+                    case "CIA-CRAC" -> ciaCrac = new CoreValidIntradayFileResource(fileName, fileUrl);
                     case "MERGED-CNEC" -> mergedCnec = new CoreValidIntradayFileResource(fileName, fileUrl);
                     case "MARKET-POINTS" -> marketPoint = new CoreValidIntradayFileResource(fileName, fileUrl);
-                    case "OCAPPI" -> ocappiMarketPoint = new CoreValidIntradayFileResource(fileName, fileUrl);
                     case "PRA" -> pra = new CoreValidIntradayFileResource(fileName, fileUrl);
                     default -> throw new IllegalStateException("Unexpected value: " + fileType);
                 }
@@ -135,9 +135,9 @@ public class CoreValidIntradayAdapterListener {
                 vertice,
                 cgm,
                 glsk,
+                ciaCrac,
                 mergedCnec,
                 marketPoint,
-                ocappiMarketPoint,
                 pra,
                 taskDto.getParameters(),
                 isLaunchedAutomatically
