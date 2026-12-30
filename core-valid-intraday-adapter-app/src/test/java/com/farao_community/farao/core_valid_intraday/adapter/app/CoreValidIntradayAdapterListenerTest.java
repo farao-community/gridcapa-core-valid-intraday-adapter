@@ -103,11 +103,11 @@ class CoreValidIntradayAdapterListenerTest {
     @BeforeEach
     void setUp() {
         cnecRamFileType = "CNEC-RAM";
-        verticeFileType = "VERTICE";
+        verticeFileType = "VERTICES";
         cgmFileType = "CGM";
         glskFileType = "GLSK";
         mergedCnecFileType = "MERGED-CNEC";
-        marketPointFileType = "MARKET-POINT";
+        marketPointFileType = "MARKET-POINTS";
         praFileType = "PRA";
 
         cnecRamFileName = "cnec-ram";
@@ -150,8 +150,8 @@ class CoreValidIntradayAdapterListenerTest {
         Assertions.assertEquals(taskDto.getId().toString(), coreValidRequest.getId());
         Assertions.assertEquals(cnecRamFileName, coreValidRequest.getCnecRam().getFilename());
         Assertions.assertEquals(cnecRamFileUrl, coreValidRequest.getCnecRam().getUrl());
-        Assertions.assertEquals(verticeFileName, coreValidRequest.getVertice().getFilename());
-        Assertions.assertEquals(verticeFileUrl, coreValidRequest.getVertice().getUrl());
+        Assertions.assertEquals(verticeFileName, coreValidRequest.getVertices().getFilename());
+        Assertions.assertEquals(verticeFileUrl, coreValidRequest.getVertices().getUrl());
         Assertions.assertEquals(cgmFileName, coreValidRequest.getCgm().getFilename());
         Assertions.assertEquals(cgmFileUrl, coreValidRequest.getCgm().getUrl());
         Assertions.assertEquals(glskFileName, coreValidRequest.getGlsk().getFilename());
