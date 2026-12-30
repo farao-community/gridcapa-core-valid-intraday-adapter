@@ -11,7 +11,7 @@
 	</parent>
 
 	<artifactId>gridcapa-core-valid-intraday-adapter</artifactId>
-	<version>1.0.0-SNAPSHOT</version>
+	<version>0.1.0-beta</version>
 	<name>gridcapa-core-valid-intraday-adapter</name>
 	<description>Application that turns a RabbitMQ request from a TaskDto to a CoreValidIntradayRequest</description>
 	<packaging>pom</packaging>
